@@ -1,0 +1,21 @@
+# Environment
+.env
+.env.*
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Models / large files
+models.nosync/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
